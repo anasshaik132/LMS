@@ -1,0 +1,11 @@
+ISBN,Title,Author,Genre,Edition,Price,Pages,Quantity
+978-0134685991,Effective Java,Joshua Bloch,Programming,3rd,45.99,416,10
+978-0596009205,Head First Design Patterns,Eric Freeman,Programming,1st,39.99,694,5
+978-0132350884,Clean Code,Robert C. Martin,Programming,1st,42.50,464,8
+978-0201633610,Design Patterns,Erich Gamma,Programming,1st,54.99,395,6
+978-1449355739,Learning Python,Mark Lutz,Programming,5th,59.99,1648,12
+978-0321125217,Domain-Driven Design,Eric Evans,Software Engineering,1st,49.99,560,4
+978-0137081073,The Clean Coder,Robert C. Martin,Professional Development,1st,34.99,256,7
+978-1617294945,Spring in Action,Craig Walls,Programming,5th,44.99,520,9
+978-0134494166,Clean Architecture,Robert C. Martin,Software Engineering,1st,39.99,432,11
+978-1491950296,Building Microservices,Sam Newman,Software Engineering,1st,49.99,280,6

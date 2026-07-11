@@ -1,0 +1,4 @@
+Name,RollNo,Email,Mobile,Department,Password
+John Doe,101,john@example.com,1234567890,CS,
+Jane Smith,102,jane@example.com,0987654321,IT,secret123
+Alice Johnson,103,alice@example.com,1122334455,ECE,pass456
